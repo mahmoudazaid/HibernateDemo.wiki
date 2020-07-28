@@ -1,2 +1,5 @@
-1. https://www.javatpoint.com/jpa-introduction
-2. https://www.javatpoint.com/hibernate-tutorial
+1. [Hibernate Documentation](https://docs.jboss.org/hibernate/orm/3.3/reference/en/html/associations.html)
+2. [Hibernate ORM](http://hibernate.org/orm/)
+3. [JPA Introduction](https://www.javatpoint.com/jpa-introduction)
+4. [Hibernate Tutorial](https://www.javatpoint.com/hibernate-tutorial)
+5. [Dzone](https://dzone.com/articles/15-reasons-to-choose-hibernate-over-jdbc)
