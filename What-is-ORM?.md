@@ -1,4 +1,4 @@
 ## Object-relational mapping (ORM, O/RM, and O/R mapping) 
-* is a programming technique for converting data between incompatible type systems in relational databases and object-oriented programming languages.
+* Functionality is used to develop and maintain a relationship between an object and relational database by mapping an object state to a database column. It is capable to handle various database operations easily such as inserting, updating, deleting, etc.
 
 ![ORM System](https://github.com/mahmoudazaid/HibernateDemo/blob/master/images/ORM-System.png)
