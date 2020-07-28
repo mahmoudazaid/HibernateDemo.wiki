@@ -3,7 +3,7 @@
 
 ![JDBC](https://github.com/mahmoudazaid/HibernateDemo/blob/master/images/jdbc.png)
 ***
-JDBC Workflow:
+### JDBC Workflow:
 1. Open a database connection
 2. Send SQL queries to a database using a JDBC driver
 3. JDBC driver connects to the database
